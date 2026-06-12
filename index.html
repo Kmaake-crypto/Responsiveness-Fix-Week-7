@@ -17,10 +17,10 @@
     .hero-text { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; color: white; }
     .hero-text h2 { font-size: 2.5rem; margin: 0 0 12px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }
     .hero-text p  { font-size: 1.1rem; text-shadow: 0 1px 3px rgba(0,0,0,0.5); }
-
+/* fixed card grid  */
     .menu-section { padding: 40px; }
     .menu-section h2 { margin-bottom: 24px; font-size: 1.4rem; }
-    .card-grid { display: grid; grid-template-columns: repeat(4, 250px); gap: 24px; }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px; }
 
     .card { border: 1px solid #eee; border-radius: 10px; overflow: hidden; }
     .card img { width: 100%; height: 160px; object-fit: cover; display: block; }
